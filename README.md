@@ -1,13 +1,3 @@
-Proyek ini merupakan aplikasi web berbasis PHP dan MySQL yang memiliki alur autentikasi pengguna, informasi jadwal, artikel edukasi, hingga formulir pendaftaran donor.
-
-* **Saran Nama Repositori:** `sistem-informasi-donor-darah` (menggantikan `ProjectWeb`)[cite: 2]
-* **Deskripsi Singkat (Kolom *About* di GitHub):**
-  > Aplikasi web sistem informasi layanan donor darah berbasis PHP dan MySQL dengan fitur autentikasi pengguna, jadwal kegiatan, artikel edukasi, dan pendaftaran donor online.
-* **Topics (Tag GitHub):** `php`, `mysql`, `web-development`, `crud`, `information-system`
-
-**Draf `README.md` (Siap Salin):**
-
-```markdown
 # Sistem Informasi Donor Darah
 
 Aplikasi berbasis web yang dirancang untuk mempermudah masyarakat dalam mengakses informasi jadwal kegiatan donor darah, membaca artikel edukasi kesehatan, serta melakukan pendaftaran calon pendonor secara daring.
